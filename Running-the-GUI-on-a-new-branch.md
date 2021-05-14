@@ -1,9 +1,9 @@
 As the GUI references the package NOT the actual code on your machine by default you need to tell it otherwise, if you want to test a new function. The error message for this issue might be related something completely different as quocs might just see compatibility issuues with the main branch.
 
-To deal with this issue I have set up a bash script 
+To deal with this issue I have set up a bash script:
 
     #!/bin/bash
-    #first activate the proper environment
+    #first activate the proper environment(s)
     #conda activate quocs
     #source quocs-venv/bin/activate
     cd src/quocs-thesuite/
@@ -20,4 +20,4 @@ To deal with this issue I have set up a bash script
     python -m pip install -e .
     python -m pip list
 
-The directories to the packages should be listed behing the 4 quocs repositories.
+As a result the directories to the packages should be listed behind the 4 quocs repositories.
