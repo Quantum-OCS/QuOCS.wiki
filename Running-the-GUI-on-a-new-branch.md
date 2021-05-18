@@ -7,7 +7,7 @@ To deal with this issue I have set up a bash script:
     #conda activate quocs
     #source quocs-venv/bin/activate
     cd src/quocs-thesuite/
-    python -m pip uninstall q}}}uocs-thesuite
+    python -m pip uninstall quocs-thesuite
     python -m pip install -e .
     cd ../../QuOCS
     python -m pip uninstall quocs-lib
