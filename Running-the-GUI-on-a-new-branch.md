@@ -1,4 +1,6 @@
-As the GUI references the package NOT the actual code on your machine by default you need to tell it otherwise, if you want to test a new function. The error message for this issue might be related something completely different as quocs might just see compatibility issuues with the main branch.
+As the GUI references the package NOT the actual code on your machine by default you need to tell it otherwise, 
+if you want to test a new function. The error message for this issue might be related something completely different 
+as quocs might just see compatibility issues with the main branch.
 
 To deal with this issue I have set up a bash script:
 
