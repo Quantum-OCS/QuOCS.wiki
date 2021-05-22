@@ -29,7 +29,7 @@ If quocs-lib does not appear as an editable package please install it in the edi
     * Set the number of super parameters, i.e. the parameters which are chosen randomly at the beginning of every super
     iteration.
     * Set the number of parameters you want to optimize
-    * Build the shape of your basis function in get_shape()
+    * Build the shape of your basis function in _get_shaped_pulse()
 
 ## Test the new basis
 * Go to the test folder and create/copy a new test algorithm function with the algorithm, and the basis you want 
