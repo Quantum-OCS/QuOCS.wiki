@@ -7,7 +7,7 @@ To deal with this issue I have set up a bash script:
     #!/bin/bash
     # first activate the proper environment(s)
     conda activate quocs
-    # cd QuOCS-thesuite/src/quocs-thesuite/
+    # source quocs-venv/bin/activate
     cd QuOCS-thesuite
     python -m pip uninstall -y quocs-thesuite
     python -m pip install -e .
@@ -21,5 +21,7 @@ To deal with this issue I have set up a bash script:
     python -m pip uninstall -y quocs-tools
     python -m pip install -e .
     python -m pip list
+
+It hast to be run in the folder containing all the directories (QuOCS, QuOCS-pyside2interface, QuOCS-thesuite, QuOCS-tools).
 
 As a result the directories to the packages should be listed behind the 4 quocs repositories.
