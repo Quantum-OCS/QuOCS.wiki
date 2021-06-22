@@ -5,20 +5,20 @@ as quocs might just see compatibility issues with the main branch.
 To deal with this issue I have set up a bash script:
 
     #!/bin/bash
-    #first activate the proper environment(s)
-    #conda activate quocs
-    #source quocs-venv/bin/activate
-    cd src/quocs-thesuite/
-    python -m pip uninstall quocs-thesuite
+    # first activate the proper environment(s)
+    conda activate quocs
+    # cd QuOCS-thesuite/src/quocs-thesuite/
+    cd QuOCS-thesuite
+    python -m pip uninstall -y quocs-thesuite
     python -m pip install -e .
-    cd ../../QuOCS
-    python -m pip uninstall quocs-lib
+    cd ../QuOCS
+    python -m pip uninstall -y quocs-lib
     python -m pip install -e .
     cd ../QuOCS-pyside2interface/
-    python -m pip uninstall quocs-pyside2interface
+    python -m pip uninstall -y quocs-pyside2interface
     python -m pip install -e .
     cd ../QuOCS-tools/
-    python -m pip uninstall quocs-tools
+    python -m pip uninstall -y quocs-tools
     python -m pip install -e .
     python -m pip list
 
