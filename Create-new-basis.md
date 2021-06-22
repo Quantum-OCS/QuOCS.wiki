@@ -62,7 +62,7 @@ In order to compile the .ui file you have to run the `convertuipy.py` script in 
 
 ## Test the new basis
 
-Re-install quocs. Expecially if you created a new branch but also otherwise it might be helpful to have a look at: [Running the GUI on a nwe branch](https://github.com/Quantum-OCS/QuOCS/wiki/Running-the-GUI-on-a-new-branch).
+Reinstall quocs. Expecially if you have created a new branch, but also in general, it might be helpful to have a look at: [Running the GUI on a new branch](https://github.com/Quantum-OCS/QuOCS/wiki/Running-the-GUI-on-a-new-branch).
 
 * Go to the test folder and create/copy a new test algorithm function with the algorithm, and the basis you want 
   to use in the file name
