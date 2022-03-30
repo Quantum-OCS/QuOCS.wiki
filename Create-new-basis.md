@@ -37,7 +37,11 @@ The main points are:
 * Set the number of super parameters, i.e. the parameters which are chosen randomly at the beginning of every super-iteration.
 * Set the number of parameters you want to optimize
 * Build the shape of your basis function in _get_shaped_pulse()
-* [Optional] Add the name of the new basis and the related module and class into the the json file `QuOCS/QuOCS/src/quocslib/utils/map_dictionary.json`
+* [Optional] Integrate the new basis into the json file `QuOCS/QuOCS/src/quocslib/utils/map_dictionary.json`
+  1. Open the json file
+  2. Within the basis_map key add a custom name for the new basis and fill the corresponding module_name and class_name.
+* If the optional step is not performed, to use the new basis the basis_module and basis_class should be provided in the optimization_dictionary file.
+
 
 ## Step 2: The GUI file (.ui)
 
