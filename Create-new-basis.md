@@ -13,13 +13,17 @@ something like this:
 ```angular2html
 Package                Version Location
 ---------------------- ------- -----------------------------------------------
-quocs-lib              0.0a1   /home/mrossign/QuOCS/QuOCS/src
-quocs-pyside2interface 0.0a1   /home/mrossign/QuOCS/QuOCS-pyside2interface/src
-quocs-thesuite         0.0a1   /home/mrossign/QuOCS/QuOCS-thesuite
-quocs-tools            0.0a1   /home/mrossign/QuOCS/QuOCS-tools
+quocs-lib              0.0a1   /home/user/QuOCS/QuOCS/src
+quocs-pyside2interface 0.0a1   /home/user/QuOCS/QuOCS-pyside2interface/src
+quocs-thesuite         0.0a1   /home/user/QuOCS/QuOCS-thesuite
+quocs-tools            0.0a1   /home/user/QuOCS/QuOCS-tools
 ```
-If quocs-lib does not appear as an editable package please install it in the editable mode
+If quocs-lib does not appear as an editable package please install it in the editable mode. 
+Clone the git repository and use the following command:
 
+  ```angular2html
+python -m pip install -e .
+```
 ---
 
 ## Step 1: QuOCS
