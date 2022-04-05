@@ -1,4 +1,4 @@
-# Using yapf (yet another code formatter) to format the code (manually)
+# Using YAPF (yet another Python formatter) to format the code (manually)
 
 ## Install yapf
 
