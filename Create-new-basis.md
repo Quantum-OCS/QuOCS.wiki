@@ -32,16 +32,35 @@ Copy the DummyBasis.py in `QuOCS/QuOCS/src/quocslib/pulses/basis` and name it ac
 
 The main points are:
 
-* Choose a suitable name for the basis class, to prevent confusion with the current implemented one. Usually the same name of the module is fine.
+* Choose a suitable name for the basis class, to prevent confusion with the current implemented one. Usually the same name as the .py file is fine.
 * Rename the basis name variable
 * Set the number of super parameters, i.e. the parameters which are chosen randomly at the beginning of every super-iteration.
 * Set the number of parameters you want to optimize
 * Build the shape of your basis function in _get_shaped_pulse()
+
+You can now link the bsis is your .json file by adding the keys ```basis_module``` and ```basis_class``` in the ```basis``` section of the ```pulses```:
+
+~~~json
+"pulses": [
+        {...
+         "basis": {
+             "basis_module": "Some_Folder.name_of_py_file",
+             "basis_class": "name_of_class",
+             ...
+         },
+         ...
+     }
+]
+~~~
+
 * [Optional] Integrate the new basis into the json file `QuOCS/QuOCS/src/quocslib/utils/map_dictionary.json`
   1. Open the json file
   2. Within the basis_map key add a custom name for the new basis and fill the corresponding module_name and class_name.
 * If the optional step is not performed, to use the new basis the basis_module and basis_class should be provided in the optimization_dictionary file.
 
+---
+
+# ONLY IF YOU WORK WITH THE GUI IN Qudi
 
 ## Step 2: The GUI file (.ui)
 
