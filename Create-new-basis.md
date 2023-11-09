@@ -1,30 +1,5 @@
 # How to create and test a new basis
-You can follow these steps to create a new basis for quocs. 
-
-## Check how your package is installed
-
-Before starting, check your quocslib package is installed in the editable mode by using:
-
-  ```angular2html
-  python -m pip list -e
-```
-This command returns the list of the packages you installed in the editable mode in your current environment, 
-something like this:
-```angular2html
-Package                Version Location
----------------------- ------- -----------------------------------------------
-quocs-lib              0.0a1   /home/user/QuOCS/QuOCS/src
-quocs-pyside2interface 0.0a1   /home/user/QuOCS/QuOCS-pyside2interface/src
-quocs-thesuite         0.0a1   /home/user/QuOCS/QuOCS-thesuite
-quocs-tools            0.0a1   /home/user/QuOCS/QuOCS-tools
-```
-If quocs-lib does not appear as an editable package please install it in the editable mode. 
-Clone the git repository and use the following command:
-
-  ```angular2html
-python -m pip install -e .
-```
----
+You can follow these steps to create a new basis for QuOCS. 
 
 ## Step 1: QuOCS
 
@@ -59,6 +34,34 @@ You can now link the bsis is your .json file by adding the keys ```basis_module`
 * If the optional step is not performed, to use the new basis the basis_module and basis_class should be provided in the optimization_dictionary file.
 
 ---
+
+# Including the basis in the packages src folder (in editable installation mode)
+
+## Check how your package is installed
+
+First, check if your quocslib package is installed in the editable mode by using:
+
+```angular2html
+  python -m pip list -e
+```
+This command returns the list of the packages you installed in the editable mode in your current environment, 
+something like this:
+```angular2html
+Package                Version Location
+---------------------- ------- -----------------------------------------------
+quocs-lib              0.0a1   /home/user/QuOCS/QuOCS/src
+quocs-pyside2interface 0.0a1   /home/user/QuOCS/QuOCS-pyside2interface/src
+quocs-thesuite         0.0a1   /home/user/QuOCS/QuOCS-thesuite
+quocs-tools            0.0a1   /home/user/QuOCS/QuOCS-tools
+```
+If quocs-lib does not appear as an editable package please install it in the editable mode. 
+Clone the git repository and use the following command:
+
+```angular2html
+python -m pip install -e .
+```
+---
+
 
 # ONLY IF YOU WORK WITH THE GUI IN Qudi
 
